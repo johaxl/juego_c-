@@ -1,0 +1,28 @@
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\bin\Debug\net8.0\Navecitas UTC.exe
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\bin\Debug\net8.0\Navecitas UTC.deps.json
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\bin\Debug\net8.0\Navecitas UTC.runtimeconfig.json
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\bin\Debug\net8.0\Navecitas UTC.dll
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\bin\Debug\net8.0\Navecitas UTC.pdb
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.AssemblyInfoInputs.cache
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.AssemblyInfo.cs
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.csproj.CoreCompileInputs.cache
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.dll
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\refint\Navecitas UTC.dll
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.pdb
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.genruntimeconfig.cache
+C:\Users\Johan\Desktop\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\ref\Navecitas UTC.dll
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\bin\Debug\net8.0\Navecitas UTC.exe
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\bin\Debug\net8.0\Navecitas UTC.deps.json
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\bin\Debug\net8.0\Navecitas UTC.runtimeconfig.json
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\bin\Debug\net8.0\Navecitas UTC.dll
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\bin\Debug\net8.0\Navecitas UTC.pdb
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.AssemblyInfoInputs.cache
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.AssemblyInfo.cs
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.csproj.CoreCompileInputs.cache
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.dll
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\refint\Navecitas UTC.dll
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.pdb
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\Navecitas UTC.genruntimeconfig.cache
+C:\Users\MSI\Desktop\Justin\6to\Nueva carpeta\1\Navecitas pium pium\Navecitas UTC\Navecitas UTC\obj\Debug\net8.0\ref\Navecitas UTC.dll
